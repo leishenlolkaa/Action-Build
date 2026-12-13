@@ -327,7 +327,7 @@ jobs:
       - name: Configure Git
         run: |
           git config --global user.name "Numbersf"
-          git config --global user.email "263623064@qq.com"
+          git config --global user.email "171352741+leishenlolkaa@users.noreply.github.com"
 
       - name: Install Dependencies + APTC
         uses: awalsh128/cache-apt-pkgs-action@latest 
